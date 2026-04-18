@@ -142,5 +142,13 @@ class ComfyUIDeployExternalAudio:
             raise
 
 
-NODE_CLASS_MAPPINGS = {"ComfyUIDeployExternalAudio": ComfyUIDeployExternalAudio}
-NODE_DISPLAY_NAME_MAPPINGS = {"ComfyUIDeployExternalAudio": "External Audio (ComfyUI Deploy)"}
+from .url_to_audio import URL_To_Audio
+
+NODE_CLASS_MAPPINGS = {
+    "ComfyUIDeployExternalAudio": ComfyUIDeployExternalAudio,
+    "URL_To_Audio": URL_To_Audio,
+}
+NODE_DISPLAY_NAME_MAPPINGS = {
+    "ComfyUIDeployExternalAudio": "External Audio (ComfyUI Deploy)",
+    "URL_To_Audio": "URL → Audio",
+}
